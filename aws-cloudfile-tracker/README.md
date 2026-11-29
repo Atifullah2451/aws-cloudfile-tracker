@@ -62,6 +62,4 @@ Attributes written:
 - `README.md` — project documentation
 - `.gitignore` — common local/secret files to exclude
 
-## Author
 
-Add your name and portfolio links here.
